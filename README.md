@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PM Internship Recommender
 
 > **Latest Update:** Full-stack recommendation prototype deployed with Flask backend, React + Vite UI, synthetic 70-internship dataset (JSON & Excel), 100% Precision@5 benchmark verification, and intelligent skill-gap analytics ("Learn these first" & "Almost ready" matching).
@@ -313,3 +314,7 @@ The dataset is available in both JSON format ([`backend/data/internships.json`](
 ## 📄 License & Attribution
 
 Prototype developed for evaluation and educational demonstration under the PM Internship Scheme.
+=======
+# PM-Internship-Scheme
+It matches the internships according to your skills and specifications
+>>>>>>> 37eca572bd59d108ff78149b0b06943ca63b4eab
